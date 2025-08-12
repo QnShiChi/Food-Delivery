@@ -1,0 +1,14 @@
+.edit__button {
+  background-color: black;
+  color: white;
+  padding: 0.8rem 1.5rem;
+  border: none;
+  cursor: pointer;
+  font-size: 1rem;
+  border-radius: 4px;
+  transition: background-color 0.2s ease;
+}
+
+.edit__button:hover {
+  background-color: #333;
+}

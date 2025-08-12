@@ -1,0 +1,44 @@
+.edit__form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  max-width: 500px;
+  margin: auto;
+}
+
+.edit__label {
+  font-weight: 500;
+  margin-bottom: 0.3rem;
+}
+
+.edit__form img {
+  width: 300px;
+  object-fit: cover;
+}
+
+.edit__input,
+.edit__textarea,
+.edit__select {
+  width: 100%;
+  padding: 0.6rem;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 1rem;
+}
+
+.edit__textarea {
+  min-height: 120px;
+  resize: vertical;
+}
+
+.edit__row {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.edit__group {
+  flex: 1;
+  min-width: 200px;
+}

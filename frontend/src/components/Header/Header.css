@@ -1,0 +1,41 @@
+.header {
+  position: relative;
+  height: 60vh;
+  margin: 30px auto;
+}
+
+.header__banner {
+  height: 100%;
+  width: 100%;
+  object-fit: cover;
+  border-radius: 50px;
+}
+
+.header-contents {
+  position: absolute;
+  bottom: 10%;
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  left: 6%;
+  max-width: 50%;
+  gap: 20px;
+}
+
+.header-contents h2 {
+  font-size: 24px;
+  color: #fff;
+  font-weight: 600;
+  line-height: 1.3;
+}
+
+.header-contents p {
+  color: #fff;
+  line-height: 1.7;
+}
+
+.header-contents button {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 15px;
+}

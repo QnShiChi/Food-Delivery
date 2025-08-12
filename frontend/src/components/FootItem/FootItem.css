@@ -1,0 +1,81 @@
+.foot-item {
+  border-radius: 12px;
+  width: 100%;
+}
+
+.foot-item__wrap-image {
+  position: relative;
+  border-top-left-radius: inherit;
+  border-top-right-radius: inherit;
+  width: 100%;
+}
+
+.foot-item__wrap-image .add {
+  width: 35px;
+  position: absolute;
+  bottom: 15px;
+  right: 15px;
+  cursor: pointer;
+  border-radius: 50%;
+}
+
+.foot-item__counter {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.foot-item__counter {
+  position: absolute;
+  background: #fff;
+  padding: 8px;
+  border-radius: 12px;
+  bottom: 15px;
+  right: 15px;
+  box-shadow: rgba(100, 100, 111, 0.2) 0px 7px 29px 0px;
+}
+
+.foot-item__counter-value {
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.foot-item__image {
+  border-top-left-radius: inherit;
+  border-top-right-radius: inherit;
+  width: 100%;
+  display: block;
+}
+
+.foot-item__info {
+  padding: 15px;
+  display: flex;
+  flex-direction: column;
+  background: #efefef;
+  border-bottom-left-radius: inherit;
+  border-bottom-right-radius: inherit;
+  gap: 10px;
+}
+
+.foot-item__rating {
+  display: flex;
+}
+
+.foot-item__name {
+  font-size: 18px;
+  font-weight: 600;
+  margin-right: auto;
+}
+
+.foot-item__stars-icon {
+}
+
+.foot-item__desc {
+  font-size: 18px;
+  line-height: 1.6;
+}
+
+.foot-item__price {
+  font-size: 20px;
+  font-weight: 600;
+}
